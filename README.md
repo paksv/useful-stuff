@@ -14,6 +14,7 @@ This repository is **public**. Before adding, committing, or pushing anything:
 
 Update this list whenever new scripts, skills, or shared data are added:
 
+- `AGENTS.md` - Guidelines for AI coding agents maintaining this repository and applying updates across machines.
 - `sync-wt.sh` - Bash script that updates a clean git worktree by fetching `origin --prune`, deriving the target branch from the worktree directory name (stripping an optional `-junie-agent` suffix), switching to that branch, and fast-forward merging `origin/main`.
 - `.agents/learn-german/SKILL.md` - Agent skill providing German B2/C1 guidance (idiomatic translations, grammar, register, and technical terminology).
 - `.gitignore` - Ignores common OS artifacts and secret/key file patterns across macOS, Linux, and Windows.
