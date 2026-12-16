@@ -1,0 +1,19 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credentials*
+
+# Editor / IDE temporary files
+*.swp
+*.swo
+*~
